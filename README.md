@@ -1,5 +1,5 @@
-# SDE-journey
-My python+DSA+SQL journey|Consistent 1% better daily... 
+# Myjourney
+My python+DSA+SQL journey
 
      
                 ------- PROGRESS TRACKER -------
